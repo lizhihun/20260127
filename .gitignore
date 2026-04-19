@@ -1,0 +1,4 @@
+model-dir/
+output/
+*.pyc
+__pycache__/
