@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "共振态粒子衰变",
+      "scale": "仄秒 (10⁻²³ s)",
+      "intensity": 55,
+      "description": "强相互作用共振态寿命在 10⁻²³ s 量级（≈10 仄秒），产生即衰变；只能由探测器径迹与不变质量重建，是分辨强子内部结构的直接证据。",
+      "isFictional": false
+    },
+    {
+      "id": 2,
+      "name": "μ子穿透大气抵达地面",
+      "scale": "微秒 (10⁻⁶ s)",
+      "intensity": 60,
+      "description": "静止寿命 2.2 µs；宇宙线 μ 子因相对论时间膨胀（γ≈10–100），寿命在实验室系被拉长，方能穿过约 10 km 大气到达海平面。",
+      "isFictional": false
+    },
+    {
+      "id": 3,
+      "name": "自由中子 β 衰变",
+      "scale": "分钟 (10² s)",
+      "intensity": 65,
+      "description": "平均寿命 879 s（14 分 39 秒；半衰期约 611 s），衰变为质子＋电子＋反中微子；束缚在原子核内则稳定，这条寿命线决定了核素表的中子富集边界。",
+      "isFictional": false
+    },
+    {
+      "id": 4,
+      "name": "蜉蝣成虫期",
+      "scale": "小时–日 (10⁴ s)",
+      "intensity": 45,
+      "description": "成虫仅存活数小时至 1 天，幼虫期可达 1–3 年；生命投入集中在幼虫，成虫只承担繁殖功能。",
+      "isFictional": false
+    },
+    {
+      "id": 5,
+      "name": "工蜂寿命",
+      "scale": "周 (10⁶ s)",
+      "intensity": 50,
+      "description": "夏季 4–6 周、冬季 3–6 个月；寿命随劳作强度反向变化，是蜂群按季节调配劳力的基础。",
+      "isFictional": false
+    },
+    {
+      "id": 6,
+      "name": "智能手机服役周期",
+      "scale": "年 (10⁷–10⁸ s)",
+      "intensity": 58,
+      "description": "典型 2–4 年；实际由系统支持终止与电池衰减决定，硬件本体寿命常更长，属于“软件裁定死亡”的器物。",
+      "isFictional": false
+    },
+    {
+      "id": 7,
+      "name": "流行语活跃期",
+      "scale": "年 (10⁷ s)",
+      "intensity": 30,
+      "description": "通常数月至数年；半衰期与平台算法更替周期同步，语言层面的短周期信号。",
+      "isFictional": false
+    },
+    {
+      "id": 8,
+      "name": "人类寿命",
+      "scale": "百年 (10⁹ s)",
+      "intensity": 88,
+      "description": "全球平均预期寿命约 73 岁（2024），最高验证纪录 122 岁（珍妮·卡尔芒）；均值与极限相差 1.7 倍，直接决定经验积累与代际传承的可用长度。",
+      "isFictional": false
+    },
+    {
+      "id": 9,
+      "name": "光盘刻录层寿命",
+      "scale": "百年 (10⁹ s)",
+      "intensity": 40,
+      "description": "刻录碟片约 30–100 年，取决于温湿度与读写次数；染料层与反射层先失效，实际常短于标称值。",
+      "isFictional": false
+    },
+    {
+      "id": 10,
+      "name": "混凝土建筑寿命",
+      "scale": "百年 (10⁹ s)",
+      "intensity": 70,
+      "description": "设计寿命 50–100 年，持续维护可达数百年（罗马万神庙约 1900 年）；设计寿命是责任边界，不是物理极限。",
+      "isFictional": false
+    },
+    {
+      "id": 11,
+      "name": "美国宪法生效期",
+      "scale": "千年 (10¹⁰ s)",
+      "intensity": 72,
+      "description": "1789 年生效至今 230 余年，累计 27 条修正案；稳定性来自高修订门槛，而非不可更改。",
+      "isFictional": false
+    },
+    {
+      "id": 12,
+      "name": "拉丁语作为口语消亡",
+      "scale": "千年 (10¹⁰–10¹¹ s)",
+      "intensity": 75,
+      "description": "日常口语约 1500 年前消亡，作为书面语与教会语延续至今；口语死亡不等于符号系统死亡。",
+      "isFictional": false
+    },
+    {
+      "id": 13,
+      "name": "狐尾松“玛土撒拉”树龄",
+      "scale": "千年 (10¹¹ s)",
+      "intensity": 65,
+      "description": "已知最老个体超过 4800 岁，生长于极端贫瘠环境，代谢近乎停滞。",
+      "isFictional": false
+    },
+    {
+      "id": 14,
+      "name": "巨型红杉树龄",
+      "scale": "千年 (10¹¹ s)",
+      "intensity": 62,
+      "description": "可达 3000 年以上，单株寿命长于多数文明史。",
+      "isFictional": false
+    },
+    {
+      "id": 15,
+      "name": "细菌芽孢休眠期",
+      "scale": "千年 (10¹⁰–10¹¹ s)",
+      "intensity": 78,
+      "description": "休眠态可存活数百年至数千年，有复活远古芽孢的报道；本质是把代谢压到检测下限以下，而非“活着”。",
+      "isFictional": false
+    },
+    {
+      "id": 16,
+      "name": "欧几里得几何定理存续",
+      "scale": "千年 (10¹¹ s)",
+      "intensity": 95,
+      "description": "沿用 2300 多年仍成立；结论不依赖经验世界，因此不存在衰变机制，与物理对象形成鲜明对照。",
+      "isFictional": false
+    },
+    {
+      "id": 17,
+      "name": "核废料隔离期",
+      "scale": "万年 (10¹¹–10¹² s)",
+      "intensity": 90,
+      "description": "钚-239 半衰期 24,100 年；降至安全水平约需 10 个半衰期（十万年量级），是唯一进入“跨文明尺度”的人造责任。",
+      "isFictional": false
+    },
+    {
+      "id": 18,
+      "name": "地球宜居窗口",
+      "scale": "十亿年 (10¹⁷ s)",
+      "intensity": 100,
+      "description": "地球约 45.4 亿岁，预计再过约 5 亿年因太阳增亮而不再适合生命；行星寿命 ≠ 宜居寿命，两者相差一个数量级。",
+      "isFictional": false
+    },
+    {
+      "id": 19,
+      "name": "太阳主序阶段",
+      "scale": "十亿年 (10¹⁷ s)",
+      "intensity": 100,
+      "description": "主序期约 100 亿年，已过约 46 亿年，余约 50 亿年；但留给复杂生命的窗口远短于主序寿命。",
+      "isFictional": false
+    },
+    {
+      "id": 20,
+      "name": "质子衰变下限",
+      "scale": "超长年级 (10⁴¹ s)",
+      "intensity": 99,
+      "description": "理论半衰期下限约 10³⁴ 年（≈3.2×10⁴¹ s），至今未观测到衰变；一旦成立，一切普通物质最终消散。",
+      "isFictional": false
+    },
+    {
+      "id": 21,
+      "name": "超大质量黑洞蒸发",
+      "scale": "超长年级 (10⁷⁴ s)",
+      "intensity": 85,
+      "description": "霍金蒸发时间约 10⁶⁷ 年（≈3.2×10⁷⁴ s），远超宇宙当前年龄 1.4×10¹⁰ 年，现有宇宙中不可能完成。",
+      "isFictional": false
+    }
+  ],
+  "customScales": [],
+  "exportVersion": "1.1",
+  "timestamp": "2026-11-26T13:27:47.000Z"
+}
